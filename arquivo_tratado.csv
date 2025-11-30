@@ -1,0 +1,101 @@
+nome_da_escola,contato_local,situacao_escola,situacao_pagamento,situacao_servico
+Escola 1 - Educar,Contato 1,ativa,pendente,alto
+Escola 2 - Nova Era,Contato 2,ativa,pago,muito baixo
+Escola 3 - Esperança,Contato 3,em avaliação,pago,médio
+Escola 4 - Horizonte,Contato 4,em avaliação,atrasado,baixo
+Escola 5 - Futuro,Contato 5,ativa,pendente,alto
+Escola 6 - Avanço,Contato 6,inativa,pago,baixo
+Escola 7 - Intelecto,Contato 7,ativa,pendente,médio
+Escola 8 - Progresso,Contato 8,ativa,pago,baixo
+Escola 9 - Horizonte,Contato 9,inativa,pago,alto
+Escola 10 - Saber,Contato 10,ativa,pago,baixo
+Escola 11 - Educar,Contato 11,ativa,pago,médio
+Escola 12 - Crescer,Contato 12,em avaliação,pendente,alto
+Escola 13 - Horizonte,Contato 13,ativa,pendente,médio
+Escola 14 - Esperança,Contato 14,ativa,pendente,baixo
+Escola 15 - Nova Era,Contato 15,ativa,pago,alto
+Escola 16 - Saber,Contato 16,ativa,pago,médio
+Escola 17 - Progresso,Contato 17,inativa,atrasado,médio
+Escola 18 - Saber,Contato 18,ativa,atrasado,alto
+Escola 19 - Crescer,Contato 19,ativa,atrasado,baixo
+Escola 20 - Nova Era,Contato 20,inativa,pago,alto
+Escola 21 - Intelecto,Contato 21,inativa,pago,alto
+Escola 22 - Intelecto,Contato 22,ativa,pendente,muito baixo
+Escola 23 - Progresso,Contato 23,ativa,pago,alto
+Escola 24 - Crescer,Contato 24,inativa,pendente,médio
+Escola 25 - Crescer,Contato 25,ativa,pago,alto
+Escola 26 - Esperança,Contato 26,ativa,atrasado,baixo
+Escola 27 - Progresso,Contato 27,ativa,pago,baixo
+Escola 28 - Nova Era,Contato 28,ativa,pendente,alto
+Escola 29 - Progresso,Contato 29,ativa,atrasado,médio
+Escola 30 - Crescer,Contato 30,ativa,pendente,médio
+Escola 31 - Progresso,Contato 31,ativa,pago,alto
+Escola 32 - Saber,Contato 32,ativa,pendente,alto
+Escola 33 - Nova Era,Contato 33,ativa,pendente,alto
+Escola 34 - Futuro,Contato 34,ativa,pago,médio
+Escola 35 - Nova Era,Contato 35,ativa,pago,baixo
+Escola 36 - Progresso,Contato 36,inativa,pendente,muito baixo
+Escola 37 - Crescer,Contato 37,ativa,atrasado,alto
+Escola 38 - Educar,Contato 38,ativa,pendente,baixo
+Escola 39 - Futuro,Contato 39,ativa,pendente,alto
+Escola 40 - Esperança,Contato 40,ativa,atrasado,médio
+Escola 41 - Intelecto,Contato 41,ativa,pago,baixo
+Escola 42 - Intelecto,Contato 42,inativa,pendente,baixo
+Escola 43 - Intelecto,Contato 43,ativa,pago,médio
+Escola 44 - Futuro,Contato 44,ativa,pago,alto
+Escola 45 - Esperança,Contato 45,inativa,atrasado,baixo
+Escola 46 - Futuro,Contato 46,inativa,atrasado,médio
+Escola 47 - Saber,Contato 47,ativa,pago,médio
+Escola 48 - Futuro,Contato 48,inativa,pago,muito baixo
+Escola 49 - Avanço,Contato 49,ativa,pago,médio
+Escola 50 - Esperança,Contato 50,ativa,pendente,baixo
+Escola 51 - Nova Era,Contato 51,ativa,pago,baixo
+Escola 52 - Futuro,Contato 52,ativa,pago,baixo
+Escola 53 - Horizonte,Contato 53,ativa,atrasado,alto
+Escola 54 - Educar,Contato 54,ativa,pago,médio
+Escola 55 - Avanço,Contato 55,ativa,pendente,médio
+Escola 56 - Educar,Contato 56,em avaliação,atrasado,baixo
+Escola 57 - Avanço,Contato 57,ativa,atrasado,baixo
+Escola 58 - Nova Era,Contato 58,inativa,pendente,alto
+Escola 59 - Esperança,Contato 59,inativa,pendente,baixo
+Escola 60 - Crescer,Contato 60,ativa,pago,baixo
+Escola 61 - Futuro,Contato 61,ativa,pago,médio
+Escola 62 - Nova Era,Contato 62,ativa,pendente,médio
+Escola 63 - Educar,Contato 63,inativa,pago,alto
+Escola 64 - Futuro,Contato 64,inativa,pago,médio
+Escola 65 - Intelecto,Contato 65,ativa,pendente,médio
+Escola 66 - Horizonte,Contato 66,ativa,pago,médio
+Escola 67 - Crescer,Contato 67,ativa,pendente,alto
+Escola 68 - Crescer,Contato 68,ativa,pago,médio
+Escola 69 - Saber,Contato 69,ativa,pendente,médio
+Escola 70 - Intelecto,Contato 70,ativa,pendente,baixo
+Escola 71 - Futuro,Contato 71,em avaliação,pago,alto
+Escola 72 - Horizonte,Contato 72,ativa,pago,alto
+Escola 73 - Educar,Contato 73,em avaliação,pendente,médio
+Escola 74 - Avanço,Contato 74,ativa,pago,alto
+Escola 75 - Esperança,Contato 75,ativa,pendente,médio
+Escola 76 - Avanço,Contato 76,ativa,atrasado,baixo
+Escola 77 - Avanço,Contato 77,ativa,atrasado,muito baixo
+Escola 78 - Crescer,Contato 78,ativa,pendente,médio
+Escola 79 - Horizonte,Contato 79,ativa,pago,médio
+Escola 80 - Futuro,Contato 80,ativa,pago,médio
+Escola 81 - Crescer,Contato 81,ativa,atrasado,baixo
+Escola 82 - Crescer,Contato 82,ativa,atrasado,muito baixo
+Escola 83 - Progresso,Contato 83,ativa,pago,médio
+Escola 84 - Saber,Contato 84,ativa,pendente,baixo
+Escola 85 - Avanço,Contato 85,ativa,pendente,médio
+Escola 86 - Saber,Contato 86,ativa,pendente,muito baixo
+Escola 87 - Futuro,Contato 87,inativa,pago,baixo
+Escola 88 - Educar,Contato 88,inativa,pago,médio
+Escola 89 - Horizonte,Contato 89,ativa,pendente,alto
+Escola 90 - Saber,Contato 90,ativa,atrasado,alto
+Escola 91 - Crescer,Contato 91,inativa,pendente,alto
+Escola 92 - Futuro,Contato 92,ativa,pendente,alto
+Escola 93 - Saber,Contato 93,ativa,pago,médio
+Escola 94 - Avanço,Contato 94,ativa,pago,médio
+Escola 95 - Educar,Contato 95,inativa,pago,baixo
+Escola 96 - Nova Era,Contato 96,ativa,pago,alto
+Escola 97 - Futuro,Contato 97,ativa,pago,baixo
+Escola 98 - Nova Era,Contato 98,inativa,pago,médio
+Escola 99 - Horizonte,Contato 99,ativa,pago,médio
+Escola 100 - Nova Era,Contato 100,inativa,pendente,médio
